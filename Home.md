@@ -1,4 +1,5 @@
-Welcome to the AndroidCodeCoverage wiki!
+Welcome to the AndroidCodeCoverage wiki!  
+More on: http://www.qalearningguide.com/2017/10/code-coverage-for-android-using-jacoco.html 
 
 Code Coverage for Android using Jacoco for Functional Tests (Manual/Automation Tests)
 
